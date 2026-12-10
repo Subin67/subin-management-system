@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+packages/
+# ready-to-run program goes in GitHub Releases, not the code
+2_Application/
+*.exe
+crash.log
+README.txt
